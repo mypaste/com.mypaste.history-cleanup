@@ -13,6 +13,12 @@ The manifest speaks MyPaste plugin protocol v3. Installation, capability mediati
 - `mypaste.plugin.json`: package identity and capability declaration.
 - `run.sh`, `src/`, `panel.html`, or `run`: package implementation.
 
+## 致谢
+
+本扩展没有引入第三方代码，实现由本项目自己完成；清理规则由本项目自己维护。
+
+进程、数据访问与剪贴板由 MyPaste 宿主提供：https://github.com/mypaste 。
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
